@@ -22,11 +22,11 @@ A console-based stack machine simulator written in C. It demonstrates how a **LI
 ## Build and run
 
 ```bash
-gcc "stack machine/main.c" -o stack_machine
+gcc src/main.c -o stack_machine
 ./stack_machine
 ```
 
-On Windows, open `stack machine/stack machine.cbp` in Code::Blocks and press Build and Run.
+On Windows, open `src/stack_machine.cbp` in Code::Blocks and press Build and Run.
 
 ## Concepts practised
 
